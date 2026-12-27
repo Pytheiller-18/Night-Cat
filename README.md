@@ -19,3 +19,8 @@
 
 ## Los 10 proyectos de GitHub con más estrellas  
 - [Proyectos](https://medium.com/@falniak95/how-to-explore-the-top-10-most-starred-github-projects-and-why-you-should-e5390a2c93f7)
+
+## Paginas Web de proyectos de inspiracion
+ - https://beckysanz.github.io/
+ - https://ssscriptmu.github.io/
+ - 
